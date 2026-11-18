@@ -1,0 +1,27 @@
+CREATE OR REPLACE TYPE CPF AS OBJECT (
+    VALOR CHAR(14)
+);
+/
+
+SET SERVEROUTPUT ON;
+DECLARE
+    v_cpf CPF;
+BEGIN
+    v_cpf := CPF('123.456.789-00');
+    DBMS_OUTPUT.PUT_LINE('CPF: ' || V_CPF.VALOR);
+END;
+/
+-- isto não funciona (o professor explicara o porque)
+--ALTER TYPE CPF
+--MODIFY ATTRIBUTES VALOR CHAR(17)
+--CASCADE;
+/
+
+DECLARE
+    V_CPF CPF;
+BEGIN
+    V_CPF := CPF('123.456.789-00');
+    
+    DBMS_OUTPUT.PUT_LINE('CPF: ' || V_CPF.VALOR);
+    DBMS_OUTPUT.PUT_LINE('Tamanho: ' || LENGTH(V_CPF.VALOR));
+END;
