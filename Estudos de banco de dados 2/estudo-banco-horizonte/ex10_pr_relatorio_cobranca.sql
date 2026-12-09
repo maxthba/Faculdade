@@ -1,5 +1,3 @@
--- Exercicio 10 | Procedure de relatorio de cobranca
-
 CREATE OR REPLACE PROCEDURE pr_relatorio_cobranca (
     p_data IN DATE
 ) IS

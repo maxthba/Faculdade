@@ -1,9 +1,3 @@
--- Exercicio 3 | Extrato com cursor explicito
--- Testes (altere as variaveis):
---   conta 1, 01/01/2025 a 31/01/2025 -> 1.000,00 -> 1.300,00 -> 1.180,00
---   conta 1, 01/04/2025 a 30/04/2025 -> inicial 1.180,00, final 1.100,00
---   conta 5, qualquer periodo        -> extrato vazio
-
 SET SERVEROUTPUT ON SIZE UNLIMITED
 
 DECLARE
@@ -29,7 +23,7 @@ BEGIN
         RETURN;
     END IF;
 
-    -- Saldo imediatamente anterior ao inicio do periodo
+    
     SELECT c.saldo_inicial
            + NVL(SUM(CASE m.tipo WHEN 'C' THEN m.valor ELSE -m.valor END), 0)
       INTO v_saldo

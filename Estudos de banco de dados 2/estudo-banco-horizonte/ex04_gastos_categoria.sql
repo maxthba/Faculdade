@@ -1,9 +1,3 @@
--- Exercicio 4 | Gastos por categoria com cursor parametrizado
--- Testes (cartao 1, altere v_competencia):
---   01/02/2025 -> RESTAURANTE, 1 compra, 300,00
---   01/04/2025 -> total geral 0,00
---   01/07/2025 -> TRANSPORTE, 1 compra, 120,00
-
 SET SERVEROUTPUT ON SIZE UNLIMITED
 
 DECLARE

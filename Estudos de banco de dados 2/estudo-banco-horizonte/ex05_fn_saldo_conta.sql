@@ -1,5 +1,3 @@
--- Exercicio 5 | Funcao de saldo em uma data
-
 CREATE OR REPLACE FUNCTION fn_saldo_conta (
     p_id_conta NUMBER,
     p_data     DATE

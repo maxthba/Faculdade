@@ -1,11 +1,3 @@
--- Exercicio 7 | Encerramento antecipado com GOTO
--- Testes (altere v_id_final):
---   1 a 5 -> conta 3, BLOQUEADA, 3 contas examinadas
---   1 a 2 -> nenhuma ocorrencia
--- Regra do GOTO: pode sair de um LOOP para um rotulo fora dele,
--- mas nao pode entrar em um LOOP/IF/bloco. O rotulo precisa vir antes
--- de uma instrucao executavel.
-
 SET SERVEROUTPUT ON SIZE UNLIMITED
 
 DECLARE

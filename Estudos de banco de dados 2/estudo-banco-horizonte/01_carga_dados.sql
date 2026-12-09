@@ -1,6 +1,3 @@
--- Banco Horizonte | 2. Carga de dados
--- Executar com F5 depois de 00_estrutura.sql. Executar uma unica vez por esquema.
-
 ALTER SESSION SET NLS_CALENDAR = 'GREGORIAN';
 
 BEGIN

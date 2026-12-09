@@ -1,6 +1,3 @@
--- Exercicio 9 | Procedure de pagamento parcial de fatura
--- Os testes usam fn_limite_disponivel (ex06). Crie a procedure ANTES dos testes.
-
 CREATE OR REPLACE PROCEDURE pr_pagar_fatura (
     p_id_fatura    IN  NUMBER,
     p_valor        IN  NUMBER,

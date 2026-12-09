@@ -1,5 +1,3 @@
--- Exercicio 6 | Funcao de limite disponivel no cartao (fotografia de 05/07/2025)
-
 CREATE OR REPLACE FUNCTION fn_limite_disponivel (
     p_id_cartao NUMBER
 ) RETURN NUMBER IS

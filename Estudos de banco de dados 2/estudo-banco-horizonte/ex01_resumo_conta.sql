@@ -1,9 +1,3 @@
--- Exercicio 1 | Resumo de conta em bloco anonimo
--- Testes (altere v_id_conta e v_data_corte):
---   conta 1    em 31/01/2025 -> credito 300,00 | debito 120,00 | saldo 1.180,00
---   conta 5    em 31/01/2025 -> totais zerados
---   conta 9999                -> mensagem de conta inexistente
-
 SET SERVEROUTPUT ON SIZE UNLIMITED
 
 DECLARE

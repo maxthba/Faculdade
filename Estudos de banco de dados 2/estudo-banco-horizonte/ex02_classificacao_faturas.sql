@@ -1,9 +1,3 @@
--- Exercicio 2 | Classificacao das faturas com CASE WHEN
--- Compras e pagamentos sao agregados separadamente antes do join,
--- para que a fatura 1 (dois pagamentos) nao duplique o total de compras.
--- Esperado para o cartao 1 em 05/07/2025:
---   1 PAGA | 2 VENCIDA | 3 VENCIDA | 4 SEM_CONSUMO | 5 PAGA | 6 A_VENCER | 7 ABERTA
-
 WITH parametros AS (
     SELECT 1 AS id_cartao, DATE '2025-07-05' AS dt_corte FROM dual
 ),

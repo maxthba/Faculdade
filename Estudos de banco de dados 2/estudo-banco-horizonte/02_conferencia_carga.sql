@@ -1,7 +1,3 @@
--- Banco Horizonte | 3. Conferencia da carga
--- A primeira consulta mostra as linhas por tabela (total 18.991).
--- As outras duas devem retornar zero.
-
 SELECT tabela, linhas
 FROM (
     SELECT 'BN_AGENCIA' AS tabela, COUNT(*) AS linhas FROM bn_agencia

@@ -1,7 +1,3 @@
--- Exercicio 8 | Procedure de transferencia
--- Depende de fn_saldo_conta (ex05). Crie a procedure ANTES de rodar os testes,
--- pois o CREATE (DDL) confirma a transacao.
-
 CREATE OR REPLACE PROCEDURE pr_transferir (
     p_id_origem        IN  NUMBER,
     p_id_destino       IN  NUMBER,
