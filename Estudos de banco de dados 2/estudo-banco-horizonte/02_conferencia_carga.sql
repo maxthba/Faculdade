@@ -2,16 +2,19 @@
 -- A primeira consulta mostra as linhas por tabela (total 18.991).
 -- As outras duas devem retornar zero.
 
-SELECT 'BN_AGENCIA' AS tabela, COUNT(*) AS linhas FROM bn_agencia
-UNION ALL SELECT 'BN_CLIENTE', COUNT(*) FROM bn_cliente
-UNION ALL SELECT 'BN_CONTA', COUNT(*) FROM bn_conta
-UNION ALL SELECT 'BN_TRANSFERENCIA', COUNT(*) FROM bn_transferencia
-UNION ALL SELECT 'BN_MOVIMENTO', COUNT(*) FROM bn_movimento
-UNION ALL SELECT 'BN_ESTABELECIMENTO', COUNT(*) FROM bn_estabelecimento
-UNION ALL SELECT 'BN_CARTAO', COUNT(*) FROM bn_cartao
-UNION ALL SELECT 'BN_FATURA', COUNT(*) FROM bn_fatura
-UNION ALL SELECT 'BN_COMPRA', COUNT(*) FROM bn_compra
-UNION ALL SELECT 'BN_PAGAMENTO', COUNT(*) FROM bn_pagamento
+SELECT tabela, linhas
+FROM (
+    SELECT 'BN_AGENCIA' AS tabela, COUNT(*) AS linhas FROM bn_agencia
+    UNION ALL SELECT 'BN_CLIENTE', COUNT(*) FROM bn_cliente
+    UNION ALL SELECT 'BN_CONTA', COUNT(*) FROM bn_conta
+    UNION ALL SELECT 'BN_TRANSFERENCIA', COUNT(*) FROM bn_transferencia
+    UNION ALL SELECT 'BN_MOVIMENTO', COUNT(*) FROM bn_movimento
+    UNION ALL SELECT 'BN_ESTABELECIMENTO', COUNT(*) FROM bn_estabelecimento
+    UNION ALL SELECT 'BN_CARTAO', COUNT(*) FROM bn_cartao
+    UNION ALL SELECT 'BN_FATURA', COUNT(*) FROM bn_fatura
+    UNION ALL SELECT 'BN_COMPRA', COUNT(*) FROM bn_compra
+    UNION ALL SELECT 'BN_PAGAMENTO', COUNT(*) FROM bn_pagamento
+)
 ORDER BY tabela;
 
 WITH transferencias_inconsistentes AS (
