@@ -40,7 +40,7 @@ SELECT id_fatura,
        total_aprovado - total_pago    AS saldo,
        CASE
            WHEN total_aprovado = 0                THEN 'SEM_CONSUMO'
-           WHEN total_aprovado - total_pago <= 0  THEN 'PAGA'
+           WHEN total_aprovado - total_pago = 0   THEN 'PAGA'
            WHEN TRUNC(dt_corte) <= dt_fechamento  THEN 'ABERTA'
            WHEN TRUNC(dt_corte) > dt_vencimento   THEN 'VENCIDA'
            ELSE 'A_VENCER'
